@@ -1,0 +1,121 @@
+:root{
+    --bg:#121212;
+    --card:#1f1f1f;
+    --display:#2a2a2a;
+    --text:#ffffff;
+    --operator:#ff9500;
+    --special:#666;
+}
+.heading{
+    text-align:center;
+    color:var(--text);
+    margin-bottom:20px;
+    font-size:32px;
+    font-weight:600;
+    letter-spacing:1px;
+}
+.light-theme{
+    --bg:#f2f2f2;
+    --card:#ffffff;
+    --display:#e8e8e8;
+    --text:#222;
+    --operator:#ff9500;
+    --special:#888;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:var(--bg);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    transition:0.4s;
+}
+
+.theme-container{
+    position:absolute;
+    top:20px;
+    right:20px;
+}
+
+#theme-toggle{
+    border:none;
+    padding:12px;
+    border-radius:50%;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.calculator{
+    background:var(--card);
+    padding:25px;
+    border-radius:25px;
+    width:350px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+#display{
+    width:100%;
+    height:80px;
+    border:none;
+    border-radius:15px;
+    background:var(--display);
+    color:var(--text);
+    font-size:32px;
+    text-align:right;
+    padding:15px;
+    margin-bottom:20px;
+}
+
+.buttons{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:12px;
+}
+
+.btn{
+    height:65px;
+    border:none;
+    border-radius:15px;
+    font-size:22px;
+    cursor:pointer;
+    background:#333;
+    color:white;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+.operator{
+    background:var(--operator);
+}
+
+.special{
+    background:var(--special);
+}
+
+.equal{
+    background:#28a745;
+}
+
+.zero{
+    grid-column:span 2;
+}
+
+.light-theme .btn{
+    background:#d6d6d6;
+    color:black;
+}
+
+.light-theme .equal{
+    color:white;
+}
